@@ -3,7 +3,7 @@ layout: post
 title: "Jól and Sumbel: The Season and the Hall"
 date: 2026-12-27 19:30:00 +0000
 categories: [Spiritual, Runic Lore, Midwinter, Hearthcraft]
-tags: [Jól, Yule, Sumbel, Old Norse, Midwinter, Omstead Press, Hearth]
+tags: [Jól, Yule, Sumbel, Old Norse, Midwinter, Lore, Hearth]
 description: "Notes on midwinter timekeeping, formal toasting, and why two Old Norse words — jól and sumbel — belong to different axes rather than rival traditions."
 ---
 
@@ -81,4 +81,4 @@ In historical echoes and modern Heathen reconstructions alike, sumbel tends to f
 
 ---
 
-*Published from **Nordhaven Lodge** (Omstead Press) — Tioga County, Pennsylvania. December 27, 2026.*
+*Published from **Nordhaven Lodge** — December 27, 2026.*

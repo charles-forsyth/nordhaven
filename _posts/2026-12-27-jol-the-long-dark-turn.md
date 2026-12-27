@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Jól: Origins, Ale, Oaths, and the Long Dark Turn of the Year"
-date: 2026-12-27 20:00:00 +0000
+date: 2026-12-27 19:00:00 +0000
 categories: [Spiritual, Runic Lore, Midwinter, Hearthcraft]
-tags: [Jól, Yule, Jul, Old Norse, Midwinter, History, Omstead Press, Hearth]
+tags: [Jól, Yule, Jul, Old Norse, Midwinter, History, Lore, Hearth]
 description: "A deep-dive monograph into the origins of Jól — from Gothic calendar fragments and Bede's Giuli months to drinking Yule, blót toasts, solemn vows, and why the old name still lights the Northern winter."
 ---
 
@@ -142,11 +142,11 @@ The result is one of the most durable survivals in European cultural history: ac
 
 ## V. Keeping Jól on the Ridge Today
 
-Out here in Tioga County, when the frost locks the ground and the wind comes off the ridge after dark, *jól* makes immediate, practical sense. You do not need costumes or borrowed theatrics to recognize it. It is simply the oldest human answer to December:
+Out here on the ridge, when the frost locks the ground and the wind comes through the pines after dark, *jól* makes immediate, practical sense. You do not need costumes or borrowed theatrics to recognize it. It is simply the oldest human answer to December:
 
 - Feed the stove.
 - Keep the water thawed and the flock sheltered.
 - Share good food, honest words, and a warm table.
 - Wait out the dark together until the light comes back.
 
-*Published from **Nordhaven Lodge** (Omstead Press) — Tioga County, Pennsylvania. December 27, 2026.*
+*Published from **Nordhaven Lodge** — December 27, 2026.*
